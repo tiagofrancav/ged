@@ -1,0 +1,78 @@
+/* Limpeza e Padrão */
+body { font-family: Arial, sans-serif; background-color: var(--fundo-claro); margin: 0; padding: 0; color: #333; }
+
+/* Paleta de Cores OKTO extraída da imagem */
+:root {
+    --azul-okto: #1e4a7d;
+    --azul-escuro: #15365c;
+    --cinza-escuro: #333333;
+    --cinza-claro: #f4f7f6;
+    --fundo-claro: #ffffff;
+    --sucesso: #28a745;
+    --erro: #dc3545;
+}
+
+/* Cabeçalho OKTO (Com espaço para Logo) */
+.header { 
+    background-color: var(--azul-okto); 
+    color: white; 
+    padding: 15px 30px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2); 
+}
+.header-logo { display: flex; align-items: center; gap: 20px; }
+.header-logo img { height: 40px; } /* Ajusta a altura da logo da OKTO */
+.header-logo h2 { margin: 0; font-size: 22px; font-weight: normal; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 20px;}
+.header-user { font-size: 14px; text-align: right; }
+.header-user a { color: white; text-decoration: none; font-weight: bold; background-color: var(--cinza-escuro); padding: 8px 15px; border-radius: 4px; margin-left: 15px; transition: 0.3s; }
+.header-user a:hover { background-color: #000; }
+
+.container { padding: 30px; max-width: 1200px; margin: 0 auto; }
+
+/* Tela de Login */
+.login-body { display: flex; align-items: center; justify-content: center; height: 100vh; background-color: var(--azul-okto); }
+.form-box { background: var(--fundo-claro); padding: 40px; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); width: 100%; max-width: 500px; margin: 40px auto; }
+.form-box-login { max-width: 350px; text-align: center; }
+.form-box-login img { max-width: 180px; margin-bottom: 25px; }
+.form-box h2 { margin-top: 0; color: var(--azul-okto); border-bottom: 2px solid var(--cinza-claro); padding-bottom: 15px;}
+
+/* Formulários */
+label { font-weight: bold; display: block; margin-top: 15px; margin-bottom: 5px; color: var(--azul-okto); text-align: left;}
+input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit; }
+button { width: 100%; padding: 12px; background-color: var(--azul-okto); color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; margin-top: 20px; font-weight: bold; transition: 0.3s; }
+button:hover { background-color: var(--azul-escuro); }
+
+/* Tabelas e Ferramentas */
+.barra-ferramentas { display: flex; justify-content: space-between; margin-bottom: 20px; align-items: center; flex-wrap: wrap; gap: 15px;}
+table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 5px rgba(0,0,0,0.1); }
+th, td { padding: 15px; border: 1px solid #eee; text-align: left; }
+th { background-color: var(--azul-okto); color: white; font-weight: bold; }
+tr:nth-child(even) { background-color: var(--cinza-claro); }
+
+/* Botões Gerais */
+.btn { padding: 10px 15px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-right: 5px; border: none; cursor: pointer; color: white;}
+.btn-novo { background-color: var(--azul-okto); }
+.btn-novo:hover { background-color: var(--azul-escuro); }
+.btn-excel { background-color: var(--sucesso); }
+.btn-admin { background-color: var(--cinza-escuro); }
+.btn-config { background-color: #e67e22; }
+.btn-abrir { background-color: var(--azul-okto); font-size: 14px; }
+.btn-voltar { display: block; text-align: center; margin-top: 20px; color: #666; text-decoration: none; }
+.btn-excluir { color: var(--erro); text-decoration: none; font-size: 16px; font-weight: bold; padding: 5px; }
+
+/* Mensagens */
+.mensagem { padding: 12px; border-radius: 4px; text-align: center; margin-bottom: 20px; color: white; font-weight: bold;}
+.sucesso { background-color: var(--sucesso); }
+.erro { background-color: var(--erro); }
+
+/* Grid Configurações */
+.grid-config { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+.box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); flex: 1; min-width: 300px; }
+.box h3 { border-bottom: 2px solid var(--azul-okto); padding-bottom: 10px; margin-top: 0; color: var(--azul-okto); }
+ul.lista-config { list-style: none; padding: 0; max-height: 300px; overflow-y: auto; }
+ul.lista-config li { background: var(--cinza-claro); margin: 8px 0; padding: 12px 15px; border: 1px solid #ddd; border-radius: 4px; font-weight: bold; color: #555; display: flex; justify-content: space-between; align-items: center; }
+.form-simples { display: flex; gap: 10px; margin-bottom: 20px; }
+.form-simples input { margin: 0; }
+.form-simples button { margin: 0; width: auto; white-space: nowrap; }
